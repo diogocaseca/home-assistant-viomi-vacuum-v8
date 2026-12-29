@@ -133,4 +133,5 @@ class ViomiBatterySensor(SensorEntity):
             self._attr_available = True
         except (DeviceException, OSError) as exc:
             self._attr_available = False
-            _LOGGER.warning("Could not update battery sensor: %s", exc)
+            detail = str(exc) or type(exc).__name__
+            _LOGGER.warning("Could not update battery sensor: %s", detail)
