@@ -1,14 +1,15 @@
 {
   "domain": "viomi_vacuum_v8",
   "name": "Viomi Vacuum V8",
-  "version": "2.0.11",
+  "codeowners": ["@nqkdev", "@KrzysztofHajdamowicz", "@tykarol", "@diogocaseca"],
+  "config_flow": true,
+  "dependencies": [],
   "documentation": "https://github.com/diogocaseca/home-assistant-viomi-vacuum-v8",
+  "iot_class": "local_polling",
+  "issue_tracker": "https://github.com/diogocaseca/home-assistant-viomi-vacuum-v8/issues",
   "requirements": [
     "construct>=2.10.59",
     "python-miio>=0.5.11"
   ],
-  "dependencies": [],
-  "codeowners": ["@nqkdev", "@KrzysztofHajdamowicz", "@tykarol", "@diogocaseca"],
-  "config_flow": true,
-  "iot_class": "local_polling"
+  "version": "2.0.11"
 }
